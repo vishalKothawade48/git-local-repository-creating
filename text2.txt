@@ -1,0 +1,3 @@
+text3.text
+
+.Ds_Store
